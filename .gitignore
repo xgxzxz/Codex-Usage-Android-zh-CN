@@ -1,0 +1,16 @@
+.signing/
+__pycache__/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.apk
+*.idsig
+*.zip
+*.jar
+*.env
+local.properties
+original/
+translated/
+signed/
